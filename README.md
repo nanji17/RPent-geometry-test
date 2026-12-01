@@ -11,7 +11,7 @@
 本轮使用 v002 清单，覆盖 12 个任务，每个任务使用 seed 1 至 5，共 60 个场景。每个场景用主相机 `agentview` 的 RGB-D 起始帧（第 0 步）测量 1 至 2 个杯碗口上缘的圆心（`ring_center`），共 65 条请求。[完整 JSON 清单](checklists/libero/libero-fixed-frame-tests-r1.json)
 
 | 任务套件 | 任务编号 | 测量目标 |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | `libero_spatial_task`、`libero_spatial_swap` | 0、4 | 浅色竖纹小杯的杯口中心 |
 | `libero_goal_task`、`libero_goal_swap` | 0、7 | 花纹碗的碗口中心 |
 | `libero_10_task`、`libero_10_swap` | 3 | 花纹碗的碗口中心 |
